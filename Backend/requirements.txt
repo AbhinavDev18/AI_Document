@@ -1,0 +1,14 @@
+langchain
+langchain_google_genai
+langchain_huggingface
+langchain_core
+langchain_community
+pypdf
+python-dotenv
+flask
+uuid
+flask-jwt-extended
+pymongo
+bcrypt
+werkzeug
+sentence-transformers
